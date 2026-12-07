@@ -1,0 +1,234 @@
+
+/* COMMON STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 15px;
+}
+
+.phone {
+    width: 360px;
+    min-height: 640px;
+    background: linear-gradient(135deg, #f8c9df, #d6d5ff);
+    padding: 25px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+/* HOME PAGE - SS1 */
+
+.home-header {
+    text-align: center;
+    margin-top: 80px;
+}
+
+.home-header h1 {
+    font-size: 28px;
+    color: #8b286f;
+}
+
+.home-header p {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.home-content {
+    margin-top: 100px;
+    text-align: center;
+}
+
+.home-content h2 {
+    color: #a53080;
+    font-size: 27px;
+}
+
+.home-content p {
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+.main-button {
+    display: inline-block;
+    background-color: #fb6e6e;
+    color: black;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.home-header + .home-content + footer {
+    position: absolute;
+    bottom: 20px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+}
+
+/* EVENTS PAGE - SS2 */
+
+.events-header {
+    margin-top: 60px;
+    margin-left: 10px;
+}
+
+.events-header h1 {
+    display: inline-block;
+    background-color: #fb6e6e;
+    padding: 8px 25px;
+    border: 1px solid black;
+    font-family: Georgia, serif;
+    font-size: 24px;
+}
+
+.events-card {
+    background-color: #d681dd;
+    width: 230px;
+    margin: 65px auto 0;
+    padding: 20px;
+    min-height: 300px;
+}
+
+.events-card h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 19px;
+}
+
+.events-card ul {
+    padding-left: 15px;
+}
+
+.events-card li {
+    font-style: italic;
+    font-size: 14px;
+    margin-bottom: 17px;
+}
+
+.events-card + .main-button {
+    display: table;
+    margin: 20px auto 0;
+}
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #222;
+}
+
+/* REGISTRATION PAGE - SS3 */
+
+.form-heading {
+    font-size: 23px;
+    font-style: italic;
+    margin: 15px 0 25px;
+    color: black;
+}
+
+form {
+    width: 100%;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 15px;
+    font-style: italic;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    height: 38px;
+    border: 1px solid black;
+    background-color: #ffffff;
+    padding: 8px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.register-button {
+    display: block;
+    margin: 25px auto 0;
+    padding: 12px 25px;
+    background-color: #0047ff;
+    color: white;
+    border: none;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* THANK YOU PAGE - SS4 */
+
+.thankyou-page {
+    background: linear-gradient(135deg, #f9d1ed, #e1d2ff);
+}
+
+.thankyou-heading {
+    font-size: 48px;
+    font-style: italic;
+    font-weight: 300;
+    color: #fa00ff;
+    margin: 45px 0 65px 20px;
+}
+
+.contact-heading {
+    font-size: 30px;
+    color: #de0db0;
+    margin-bottom: 35px;
+}
+
+.contact-details {
+    margin-left: 25px;
+}
+
+.contact-details p {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    overflow-wrap: anywhere;
+}
+
+.contact-details a {
+    color: black;
+    text-decoration: none;
+}
+
+.thankyou-page .main-button {
+    margin-top: 35px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 400px) {
+    body {
+        padding: 0;
+    }
+
+    .phone {
+        width: 100%;
+        border-radius: 0;
+    }
+}

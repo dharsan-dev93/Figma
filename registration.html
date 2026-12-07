@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="phone">
+
+        <h1 class="form-heading">
+            EVENT REGISTRATION
+            <br>
+            FORM:
+        </h1>
+
+        <form action="thankyou.html" method="get">
+
+            <div class="form-group">
+                <label for="name">NAME</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="gender">GENDER</label>
+                <select id="gender" name="gender" required>
+                    <option value="">Select Gender</option>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="regno">REGISTER NO</label>
+                <input type="text" id="regno" name="regno"
+                       placeholder="Enter register number" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">PHONE NO</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="Enter phone number"
+                       pattern="[0-9]{10}" required>
+            </div>
+
+            <div class="form-group">
+                <label for="department">DEPARTMENT</label>
+                <input type="text" id="department" name="department"
+                       placeholder="Enter department" required>
+            </div>
+
+            <button type="submit" class="register-button">
+                REGISTER
+            </button>
+
+        </form>
+
+        <a href="events.html" class="back-link">Back to Events</a>
+
+    </div>
+
+</body>
+</html>
